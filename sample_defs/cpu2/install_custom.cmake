@@ -45,4 +45,4 @@ add_cfe_tables(sc sc_append_test.c)
 
 # This executes the startup script generator
 install(SCRIPT ${MISSION_DEFS}/generate_startup.cmake)
-install(CODE "generate_cfs_startup_script(\"${TGTNAME}/${INSTALL_SUBDIR}\" ${${TGTNAME}_APPLIST})")
+install(CODE "generate_cfs_startup_script(\"${TGTNAME}/${INSTALL_SUBDIR}\" ${${TGTNAME}_STATIC_APPLIST})")

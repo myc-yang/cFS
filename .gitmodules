@@ -9,7 +9,7 @@
 	url = https://github.com/nasa/PSP.git
 [submodule "apps/ci_lab"]
 	path = apps/ci_lab
-	url = https://github.com/nasa/ci_lab.git
+	url = https://github.com/myc-yang/ci_lab.git
 [submodule "apps/to_lab"]
 	path = apps/to_lab
 	url = https://github.com/nasa/to_lab.git
@@ -39,7 +39,7 @@
 	url = https://github.com/nasa/CF.git
 [submodule "apps/cs"]
 	path = apps/cs
-	url = https://github.com/nasa/CS.git
+	url = https://github.com/myc-yang/fix-address-sanitizer.git
 [submodule "apps/ds"]
 	path = apps/ds
 	url = https://github.com/nasa/DS.git
@@ -70,3 +70,6 @@
 [submodule "tools/commandline-tools"]
 	path = tools/commandline-tools
 	url = https://github.com/nasa/cfs-commandline-tools.git
+[submodule "libs/hammer_parse"]
+	path = libs/hammer_parse
+	url = https://github.com/myc-yang/hammer_parse.git
