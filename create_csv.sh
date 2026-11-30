@@ -4,7 +4,7 @@
 # Run script after using copy_relevant_queries.sh
 
 echo "Running axle-sarif to generate DB..."
-axle-sarif -p build-native_std/native/default_cpu1/compile_commands.json -o cfs-sarif.sarif --write-axledb cfs-db.db -q relevant_queries/use-of-csignal.aql
+axle-sarif -p build-native_std/native/default_cpu1/compile_commands.json -o cfs-sarif.sarif --write-axledb cfs-db.db -q relevant_queries/bitwise-operator-boolean-operand.aql
 
 # Stop the script if axle-sarif fails
 if [ $? -ne 0 ]; then
