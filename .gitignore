@@ -1,2 +1,8 @@
 /build*/
+/.vscode/
+*.sarif
+relevant_queries/
+codesonar_582_coding_standards.conf
+copy_relevant_queries.sh
+create_csv.h
 
