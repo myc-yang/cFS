@@ -162,7 +162,6 @@ SET(cpu1_STATIC_SYMLIST
     "FM_AppMain,FM"
     "HK_AppMain,HK"
     "HS_AppMain,HS"
-    "MM_AppMain,MM"
     "SC_AppMain,SC"
     "MD_AppMain,MD"
     "CS_AppMain,CS"
